@@ -1,0 +1,20 @@
+{
+  "name": "playwright-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:login": "playwright test --grep \"TC_Login_002\" --project=chromium",
+    "test:signup": "playwright test --grep \"TC_Signup_001\" --project=chromium",
+    "test:logout": "playwright test --grep \"TC_Logout_003\" --project=chromium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+  }
+}
